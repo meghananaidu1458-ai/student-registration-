@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #89f7fe, #66a6ff);
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            width: 65%;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #3157a4;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+        }
+
+        fieldset {
+            border: 2px solid #66a6ff;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            padding: 20px;
+        }
+
+        legend {
+            color: #3157a4;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        .options input {
+            width: auto;
+        }
+
+        .options label {
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        button {
+            background: #3157a4;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 8px;
+        }
+
+        button:hover {
+            background: #183675;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+
+        .reset {
+            background: #777;
+        }
+
+        .footer {
+            text-align: center;
+            color: gray;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Registration Form</h1>
+    <p>Enter your details to register</p>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Date of Birth:</label>
+            <input type="date">
+
+            <label>Age:</label>
+            <input type="number" min="15" max="30">
+
+            <label>Gender:</label>
+            <div class="options">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+                <label><input type="radio" name="gender"> Other</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label>Email Address:</label>
+            <input type="email" placeholder="example@gmail.com" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter phone number">
+
+            <label>Address:</label>
+            <textarea rows="4" placeholder="Enter your address"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Educational Information</legend>
+
+            <label>College Name:</label>
+            <input type="text" placeholder="Enter college name">
+
+            <label>Department:</label>
+            <select>
+                <option>Select Department</option>
+                <option>Computer Science</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+                <option>Information Science</option>
+            </select>
+
+            <label>Year of Study:</label>
+            <select>
+                <option>Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Hobbies and Skills</legend>
+
+            <label>Select Your Hobbies:</label>
+            <div class="options">
+                <label><input type="checkbox"> Reading</label>
+                <label><input type="checkbox"> Music</label>
+                <label><input type="checkbox"> Dancing</label>
+                <label><input type="checkbox"> Sports</label>
+            </div>
+
+            <label>Technical Skills:</label>
+            <div class="options">
+                <label><input type="checkbox"> HTML</label>
+                <label><input type="checkbox"> Python</label>
+                <label><input type="checkbox"> Java</label>
+                <label><input type="checkbox"> C</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Other Details</legend>
+
+            <label>Upload Photograph:</label>
+            <input type="file" accept="image/*">
+
+            <label>Why do you want to join this course?</label>
+            <textarea rows="4" placeholder="Write your answer"></textarea>
+        </fieldset>
+
+        <div class="options">
+            <label>
+                <input type="checkbox" required>
+                I agree to the terms and conditions.
+            </label>
+        </div>
+
+        <div class="buttons">
+            <button type="submit">Register Now</button>
+            <button type="reset" class="reset">Clear Form</button>
+        </div>
+
+    </form>
+
+    <div class="footer">
+        <p>© 2026 Student Registration Portal</p>
+    </div>
+
+</div>
+
+</body>
+</html>
